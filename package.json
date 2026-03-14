@@ -21,7 +21,7 @@
   "private": true,
   "dependencies": {
     "@angular/common": "^20.3.14",
-    "@angular/compiler": "^20.3.16",
+    "@angular/compiler": "^20.3.18",
     "@angular/core": "^20.0.5",
     "@angular/forms": "^20.0.5",
     "@angular/platform-browser": "^20.0.5",
@@ -33,7 +33,7 @@
   "devDependencies": {
     "@angular/build": "^20.0.4",
     "@angular/cli": "^20.0.4",
-    "@angular/compiler-cli": "^20.3.16",
+    "@angular/compiler-cli": "^20.3.18",
     "@types/jasmine": "~5.1.0",
     "jasmine-core": "~5.7.0",
     "karma": "~6.4.0",
